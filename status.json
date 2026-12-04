@@ -6,10 +6,10 @@
     "title": "",
     "game": "",
     "startedAt": null,
-    "followers": null,
+    "followers": 3454,
     "lastBroadcast": {
-      "title": "Хорроры с маленьким сонным кроликом | !funpay",
-      "startedAt": "2026-12-02T21:00:54.615725Z"
+      "title": "Марафон инди (и не только) хорроров с вечно сонным Тимориком | !funpay",
+      "startedAt": "2026-12-03T21:50:15.635014Z"
     },
     "videos": [],
     "clips": [
@@ -29,7 +29,7 @@
         "title": "ммм, какие стоны",
         "date": "2024-09-23T17:47:18Z",
         "seconds": 6,
-        "views": 190,
+        "views": 191,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/831cbfec-57e7-4782-bc24-d289a4cdcd67/landscape/thumb/thumb-0000000000-1920x1080.jpg",
         "url": "https://www.twitch.tv/timoravoo/clip/BoxyDifferentWebDuDudu-DolxyN4eUO56i5go"
       },
@@ -59,7 +59,7 @@
         "title": "03.10.2026 для стрика",
         "date": "2026-10-03T18:29:23Z",
         "seconds": 5,
-        "views": 144,
+        "views": 145,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/620dc1b3-5bf3-42cd-b2c1-bdddc1680924/landscape/thumb/thumb-0000000000-1920x1080.jpg",
         "url": "https://www.twitch.tv/timoravoo/clip/HeadstrongPeacefulCookieHumbleLife-3vz5t_Sp_yQlnmi2"
       },
@@ -104,7 +104,7 @@
   },
   "discord": {
     "name": "ПЛОХОЕ ВЛИЯНИЕ",
-    "members": 108,
+    "members": 110,
     "icon": "https://cdn.discordapp.com/icons/1552303841855406151/a_9e452b6636f163a7618d95d14b5a583b.png?size=128",
     "invite": "https://discord.gg/zgbhEWNeCZ"
   }
