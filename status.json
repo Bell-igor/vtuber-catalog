@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "Учусь играть в Марвел, чтобы забрать акулку с милыми звуками ><| !funpay",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-08T15:00:17Z",
-    "followers": 3455,
+    "startedAt": null,
+    "followers": 3454,
     "lastBroadcast": {
       "title": "Учусь играть в Марвел, чтобы забрать акулку с милыми звуками ><| !funpay",
-      "startedAt": "2026-12-08T15:00:22.828019Z"
+      "startedAt": "2026-12-08T18:36:00.051537Z"
     },
     "videos": [],
     "clips": [
@@ -59,7 +59,7 @@
         "title": "03.10.2026 для стрика",
         "date": "2026-10-03T18:29:23Z",
         "seconds": 5,
-        "views": 145,
+        "views": 149,
         "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/620dc1b3-5bf3-42cd-b2c1-bdddc1680924/landscape/thumb/thumb-0000000000-1920x1080.jpg",
         "url": "https://www.twitch.tv/timoravoo/clip/HeadstrongPeacefulCookieHumbleLife-3vz5t_Sp_yQlnmi2"
       },
