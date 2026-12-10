@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": false,
-    "title": "",
+    "live": true,
+    "title": "Невдуплёныш Тиморыш и отчаянное выживание в Майнкрафте | !funpay",
     "game": "",
-    "startedAt": null,
-    "followers": 3451,
+    "startedAt": "2026-12-10T14:56:28Z",
+    "followers": 3454,
     "lastBroadcast": {
-      "title": "Майнкрафт и желание отстроить свой город. Поможете? | !funpay",
-      "startedAt": "2026-12-09T20:24:14.52815Z"
+      "title": "Невдуплёныш Тиморыш и отчаянное выживание в Майнкрафте | !funpay",
+      "startedAt": "2026-12-10T14:56:35.451369Z"
     },
     "videos": [],
     "clips": [
