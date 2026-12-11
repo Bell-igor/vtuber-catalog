@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "Невдуплёныш Тиморыш и отчаянное выживание в Майнкрафте | !funpay",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-10T14:56:28Z",
-    "followers": 3454,
+    "startedAt": null,
+    "followers": 3452,
     "lastBroadcast": {
       "title": "Невдуплёныш Тиморыш и отчаянное выживание в Майнкрафте | !funpay",
-      "startedAt": "2026-12-10T14:56:35.451369Z"
+      "startedAt": "2026-12-10T20:58:22.743082Z"
     },
     "videos": [],
     "clips": [
