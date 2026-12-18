@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": false,
-    "title": "",
+    "live": true,
+    "title": "Откуда взялся этот ваш Новый Год? И в чём разница между ним и Рождеством? Разбираемся, изучаем и болтаем! | !лутерея",
     "game": "",
-    "startedAt": null,
-    "followers": 3456,
+    "startedAt": "2026-12-18T14:59:54Z",
+    "followers": 3458,
     "lastBroadcast": {
       "title": "Откуда взялся этот ваш Новый Год? И в чём разница между ним и Рождеством? Разбираемся, изучаем и болтаем! | !лутерея",
-      "startedAt": "2026-12-12T18:52:37.084848Z"
+      "startedAt": "2026-12-18T15:00:01.527535Z"
     },
     "videos": [],
     "clips": [
@@ -104,7 +104,7 @@
   },
   "discord": {
     "name": "ПЛОХОЕ ВЛИЯНИЕ",
-    "members": 130,
+    "members": 129,
     "icon": "https://cdn.discordapp.com/icons/1552303841855406151/a_9e452b6636f163a7618d95d14b5a583b.png?size=128",
     "invite": "https://discord.gg/zgbhEWNeCZ"
   }
