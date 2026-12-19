@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "ВИТУБЕРЫ РВУТСЯ В КИБЕРСПОРТ! Но рваными остаются только их тузы... | Clash | !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-19T14:59:11Z",
-    "followers": 3459,
+    "startedAt": null,
+    "followers": 3460,
     "lastBroadcast": {
       "title": "ВИТУБЕРЫ РВУТСЯ В КИБЕРСПОРТ! Но рваными остаются только их тузы... | Clash | !лутерея",
-      "startedAt": "2026-12-19T14:59:18.679594Z"
+      "startedAt": "2026-12-19T19:08:27.240846Z"
     },
     "videos": [],
     "clips": [
