@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "ВИТУБЕРЫ В КИБЕРСПОРТЕ... ВЫ ТОЧНО НЕ ЗАХОТИТЕ ТАКИХ ТИММЕЙТОВ | Clash | !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-20T14:59:36Z",
-    "followers": 3463,
+    "startedAt": null,
+    "followers": 3462,
     "lastBroadcast": {
       "title": "ВИТУБЕРЫ В КИБЕРСПОРТЕ... ВЫ ТОЧНО НЕ ЗАХОТИТЕ ТАКИХ ТИММЕЙТОВ | Clash | !лутерея",
-      "startedAt": "2026-12-20T14:59:43.169042Z"
+      "startedAt": "2026-12-20T19:03:59.400281Z"
     },
     "videos": [],
     "clips": [
@@ -104,7 +104,7 @@
   },
   "discord": {
     "name": "ПЛОХОЕ ВЛИЯНИЕ",
-    "members": 127,
+    "members": 128,
     "icon": "https://cdn.discordapp.com/icons/1552303841855406151/a_9e452b6636f163a7618d95d14b5a583b.png?size=128",
     "invite": "https://discord.gg/zgbhEWNeCZ"
   }
