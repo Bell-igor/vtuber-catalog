@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "🎄 ВИТУБЕРЫ СТРОИЛИ ЭТО ЦЕЛУЮ НЕДЕЛЮ! | Новогодний Minecraft и болталка | !снежок | !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-21T14:59:16Z",
-    "followers": 3461,
+    "startedAt": null,
+    "followers": 3465,
     "lastBroadcast": {
       "title": "🎄 ВИТУБЕРЫ СТРОИЛИ ЭТО ЦЕЛУЮ НЕДЕЛЮ! | Новогодний Minecraft и болталка | !снежок | !лутерея",
-      "startedAt": "2026-12-21T14:59:21.483477Z"
+      "startedAt": "2026-12-21T19:18:51.180463Z"
     },
     "videos": [],
     "clips": [
