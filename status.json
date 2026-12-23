@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "❌⭕ КИБЕРСПОРТ, КОТОРЫЙ МЫ ЗАСЛУЖИЛИ | Турнир по крестикам-ноликам от «Плохого влияния» | !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-23T14:59:40Z",
-    "followers": 3469,
+    "startedAt": null,
+    "followers": 3470,
     "lastBroadcast": {
       "title": "❌⭕ КИБЕРСПОРТ, КОТОРЫЙ МЫ ЗАСЛУЖИЛИ | Турнир по крестикам-ноликам от «Плохого влияния» | !лутерея",
-      "startedAt": "2026-12-23T14:59:45.483676Z"
+      "startedAt": "2026-12-23T18:34:54.847469Z"
     },
     "videos": [],
     "clips": [
