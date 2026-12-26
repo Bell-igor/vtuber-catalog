@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "✨🏆 Смотрим RUvtuber Awards 2026 от @petlyusha | БОЛЕЕМ ЗА @moon_beast_yui в категории АСМР | !сервер !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-26T14:00:11Z",
+    "startedAt": null,
     "followers": 3472,
     "lastBroadcast": {
       "title": "✨🏆 Смотрим RUvtuber Awards 2026 от @petlyusha | БОЛЕЕМ ЗА @moon_beast_yui в категории АСМР | !сервер !лутерея",
-      "startedAt": "2026-12-26T14:00:16.804475Z"
+      "startedAt": "2026-12-26T17:14:24.995189Z"
     },
     "videos": [],
     "clips": [
@@ -104,7 +104,7 @@
   },
   "discord": {
     "name": "ПЛОХОЕ ВЛИЯНИЕ",
-    "members": 129,
+    "members": 128,
     "icon": "https://cdn.discordapp.com/icons/1552303841855406151/a_9e452b6636f163a7618d95d14b5a583b.png?size=128",
     "invite": "https://discord.gg/zgbhEWNeCZ"
   }
