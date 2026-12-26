@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": false,
-    "title": "",
+    "live": true,
+    "title": "✨🏆 Смотрим RUvtuber Awards 2026 от @petlyusha | БОЛЕЕМ ЗА @moon_beast_yui в категории АСМР | !сервер !лутерея",
     "game": "",
-    "startedAt": null,
-    "followers": 3473,
+    "startedAt": "2026-12-26T14:00:11Z",
+    "followers": 3472,
     "lastBroadcast": {
-      "title": "🎄🎁 С РОЖДЕСТВОМ! Раздаём подарки участникам Майнкрафт-ивента | !лутерея",
-      "startedAt": "2026-12-25T18:36:12.840307Z"
+      "title": "✨🏆 Смотрим RUvtuber Awards 2026 от @petlyusha | БОЛЕЕМ ЗА @moon_beast_yui в категории АСМР | !сервер !лутерея",
+      "startedAt": "2026-12-26T14:00:16.804475Z"
     },
     "videos": [],
     "clips": [
