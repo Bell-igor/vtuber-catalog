@@ -2,14 +2,14 @@
   "twitch": {
     "login": "timoravoo",
     "displayName": "TimoraVoo",
-    "live": true,
-    "title": "🎄👻ПЫТАЮСЬ ОСТАВИТЬ ВСРАТЫЕ ИНДИ-ХОРРОРЫ В УХОДЯЩЕМ ГОДУ, НО... они всегда возвращаются | !лутерея",
+    "live": false,
+    "title": "",
     "game": "",
-    "startedAt": "2026-12-30T15:00:13Z",
-    "followers": 3474,
+    "startedAt": null,
+    "followers": 3475,
     "lastBroadcast": {
       "title": "🎄👻ПЫТАЮСЬ ОСТАВИТЬ ВСРАТЫЕ ИНДИ-ХОРРОРЫ В УХОДЯЩЕМ ГОДУ, НО... они всегда возвращаются | !лутерея",
-      "startedAt": "2026-12-30T15:00:19.906955Z"
+      "startedAt": "2026-12-30T20:53:29.060118Z"
     },
     "videos": [],
     "clips": [
